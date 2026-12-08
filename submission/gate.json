@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.10,
+ "min_same_top_pct": 85,
+ "max_vi_drop_pts": 5,
+ "why": "Trợ lý trả lời tài xế về đơn, tuyến và lịch: sai một mã đơn là sai việc thật, nên bản nén chỉ được tụt tối đa 5 điểm % trên 30 task tiếng Việt, giữ ≥ 85 % token đầu trùng bản BF16 và mean KLD ≤ 0,10 so với BF16."
 }
